@@ -1,7 +1,7 @@
-// Programmable Metronome v0.6 — all audio is embedded in index.html.
+// Programmable Metronome v0.8 — all audio is embedded in index.html.
 const base = self.registration.scope;
 const PREFIX = 'programmable-metronome@'+base+'@';
-const CACHE = PREFIX+'v0.6';
+const CACHE = PREFIX+'v0.8';
 const entry = new URL('index.html', base).href;
 const root = new URL('./', base).href;
 const manifest = new URL('manifest.webmanifest', base).href;
