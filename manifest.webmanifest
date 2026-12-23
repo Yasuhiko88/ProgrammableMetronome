@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "プログラマブルメトロノーム",
+  "short_name": "メトロノーム",
+  "description": "Programmable Metronome — 音声・変拍子対応",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f9",
+  "theme_color": "#176a75",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
